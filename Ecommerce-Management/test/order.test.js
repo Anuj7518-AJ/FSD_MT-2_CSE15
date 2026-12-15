@@ -14,6 +14,8 @@ test("order validation rejects an empty items list", async () => {
         return true;
     });
 });
+//next test checks that the order validation accepts a non-empty items list
+
 
 test("order validation accepts a non-empty items list", async () => {
     const order = new Order({
