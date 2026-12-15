@@ -104,7 +104,7 @@ Add a product with `{"productId":"<product-id>","quantity":2}`. Quantity default
 | `GET` | `/api/orders` | List all orders |
 | `GET` | `/api/orders/:id` | Get one order |
 
-Order placement requires a non-empty cart and sufficient stock. The order, stock deductions, and cart clearing happen together in a MongoDB transaction. If an item is unavailable, the order fails without partially reducing stock.
+Order placement requires a non-empty cart and sufficient stock. The order model also rejects orders without items. The order, stock deductions, and cart clearing happen together in a MongoDB transaction. If an item is unavailable, the order fails without partially reducing stock.
 
 ## Error responses
 
