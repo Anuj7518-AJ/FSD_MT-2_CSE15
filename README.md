@@ -1,4 +1,4 @@
-# 🛒 E-Commerce Management System
+# 🛒 E-Commerce REST API
 
 A backend-based E-Commerce Management System developed using **Node.js, Express.js, and MongoDB**. This project provides RESTful APIs for product management, shopping cart operations, and order processing.
 
